@@ -1,0 +1,6 @@
+Transfers | Minimum walking time
+The footbridge links the arrival quay A to the departure quay B. A transfer of type 2 requires at least min_transfer_time seconds. An exact tie is allowed. Simulate a delay on the inbound L1 only. Departures run to schedule.
+Transbordos | Tiempo mínimo a pie del muelle A al B, en segundos. Llegar justo a tiempo permite el transbordo. Solo L1 puede retrasarse en la simulación.
+---
+from_stop_id,to_stop_id,transfer_type,min_transfer_time
+A,B,2,180

@@ -1,0 +1,8 @@
+Calendar | Weekly service
+Normal Saturday and Sunday service. The extra service runs only when the date exceptions add it. Always check the exception table before assuming a trip runs.
+Calendario | Los servicios habituales dependen del día de la semana. El servicio extra solo circula si hay una excepción para esa fecha.
+---
+service_id,monday,tuesday,wednesday,thursday,friday,saturday,sunday,start_date,end_date
+sat,0,0,0,0,0,1,0,20261201,20261231
+satlocal,0,0,0,0,0,1,0,20261201,20261231
+sun,0,0,0,0,0,0,1,20261201,20261231

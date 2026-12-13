@@ -1,0 +1,11 @@
+Trips | Join each trip with its service
+The arrival from Faro is L1. All candidate departures head to Mercado. The manifest below lists every trip in this example, including any that run only on exceptional dates.
+Viajes | L1 llega desde Faro. Todas las salidas desde el muelle van al Mercado. El servicio define las fechas de cada viaje.
+---
+route_id,service_id,trip_id
+L,sat,L1
+X,sun,X6
+W,satlocal,W3
+E,extra,E8
+N,sun,N2
+R,sun,R9

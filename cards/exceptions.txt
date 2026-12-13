@@ -1,0 +1,8 @@
+Exceptions | Added and removed service dates
+Apply date exceptions to the service date, even for trips after midnight. Type 1 adds service and type 2 removes it. This is the complete exception list for this snapshot.
+Excepciones | Aplica cada cambio a la fecha de servicio. El código 1 añade servicio y el 2 lo cancela.
+---
+service_id,date,exception_type
+satlocal,20261212,2
+satlocal,20261226,2
+extra,20261213,1

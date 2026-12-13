@@ -1,0 +1,6 @@
+Clock | Service day and coverage
+This fictional timetable covers Isla Clara, a fixed UTC-04:00 network, in December 2026. There are no other Isla Clara connections in this snapshot. A time of 24:04:00 belongs to the previous service date and reads 00:04:00 on the next civil date. Keep each date until the comparison. The inbound bus leaves Faro late on Saturday. The transfer occurs on Sunday.
+Reloj | Los horarios después de medianoche pueden pertenecer al sábado o al domingo. Conserva la fecha de servicio de cada salida.
+---
+first_sunday,last_sunday,zone
+20261206,20261227,UTC-04:00

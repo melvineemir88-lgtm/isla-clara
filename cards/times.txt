@@ -1,0 +1,18 @@
+Stop times | Quay departures and boarding
+Transfer from quay A to quay B. At the connecting stop, pickup_type 1 means boarding is unavailable. Type 0 permits ordinary boarding. Times use each trip's own service date.
+Horarios | Transbordo del muelle A al B. La recogida con código 1 impide subir al autobús. El código 0 permite abordar.
+---
+trip_id,arrival_time,departure_time,stop_id,stop_sequence,pickup_type
+L1,23:48:00,23:48:00,FARO,1,0
+L1,24:01:00,24:01:00,A,2,1
+X6,00:03:30,00:03:30,B,1,0
+X6,00:15:00,00:15:00,MERCADO,2,1
+W3,24:04:00,24:04:00,B,1,0
+W3,24:16:00,24:16:00,MERCADO,2,1
+E8,00:04:00,00:04:00,B,1,0
+E8,00:18:00,00:18:00,MERCADO,2,1
+N2,00:00:00,00:00:00,FARO,1,0
+N2,00:05:00,00:05:00,B,2,1
+N2,00:19:00,00:19:00,MERCADO,3,1
+R9,00:11:00,00:11:00,B,1,0
+R9,00:22:00,00:22:00,MERCADO,2,1
