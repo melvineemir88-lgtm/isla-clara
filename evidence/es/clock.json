@@ -1,0 +1,100 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "b6cfd9300325e0a18f14ade7cca9f7ccc0ba895f60467809af1e1dda2f26294b",
+    "stateRoot": "sha256-d5ebf00fc86a20116d1b48cb76546abafc09167845edb958242f47c30d00d74e"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_ac952b29ae28413fbbc361af",
+    "createdAt": "2026-12-13T15:41:10.342Z",
+    "imageId": "files",
+    "byteSha256": "b6cfd9300325e0a18f14ade7cca9f7ccc0ba895f60467809af1e1dda2f26294b",
+    "stateRoot": "sha256-d5ebf00fc86a20116d1b48cb76546abafc09167845edb958242f47c30d00d74e",
+    "query": "reloj fecha",
+    "match": "all",
+    "hitCount": 1,
+    "durationMs": 15,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-d5ebf00fc86a20116d1b48cb76546abafc09167845edb958242f47c30d00d74e",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 8,
+        "textQuery": {
+          "mode": "all",
+          "terms": [
+            {
+              "text": "reloj",
+              "phrase": false
+            },
+            {
+              "text": "fecha",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-1b6044822105f60ae60c5fb81f2ee1612a6d19879aca7087b5b9755f65f1cf26",
+      "hits": [
+        {
+          "objectId": "sha256-55c3b8b4d9d71ae8df241483338b909377ce218a7cf2d97d5a3312ac556c1c44",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-9909837ee4470e065c620bb71d340c787bc2e54e47783a33468bc5eb52afd26e"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-d5ebf00fc86a20116d1b48cb76546abafc09167845edb958242f47c30d00d74e",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-1b6044822105f60ae60c5fb81f2ee1612a6d19879aca7087b5b9755f65f1cf26",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-55c3b8b4d9d71ae8df241483338b909377ce218a7cf2d97d5a3312ac556c1c44",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-c318b1efd8d94246264e0d96f8b3b7d75c6bd9ac4ad928efa387af7abe40aebd"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-55c3b8b4d9d71ae8df241483338b909377ce218a7cf2d97d5a3312ac556c1c44",
+        "start": 0,
+        "end": 633
+      }
+    ]
+  }
+}
