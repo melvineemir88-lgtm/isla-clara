@@ -1,0 +1,112 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "b6cfd9300325e0a18f14ade7cca9f7ccc0ba895f60467809af1e1dda2f26294b",
+    "stateRoot": "sha256-d5ebf00fc86a20116d1b48cb76546abafc09167845edb958242f47c30d00d74e"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_4a2ae44878f443d0a0afddb1",
+    "createdAt": "2026-12-13T15:41:10.404Z",
+    "imageId": "files",
+    "byteSha256": "b6cfd9300325e0a18f14ade7cca9f7ccc0ba895f60467809af1e1dda2f26294b",
+    "stateRoot": "sha256-d5ebf00fc86a20116d1b48cb76546abafc09167845edb958242f47c30d00d74e",
+    "query": "quay departures boarding stop times",
+    "match": "all",
+    "hitCount": 1,
+    "durationMs": 12,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-d5ebf00fc86a20116d1b48cb76546abafc09167845edb958242f47c30d00d74e",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 8,
+        "textQuery": {
+          "mode": "all",
+          "terms": [
+            {
+              "text": "quay",
+              "phrase": false
+            },
+            {
+              "text": "departures",
+              "phrase": false
+            },
+            {
+              "text": "boarding",
+              "phrase": false
+            },
+            {
+              "text": "stop",
+              "phrase": false
+            },
+            {
+              "text": "times",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-811c169c4b4a499d0d4e5b84314dbab781404199f2e725852efe2be7c4f17952",
+      "hits": [
+        {
+          "objectId": "sha256-8762e72bcf4e9e9697ce6575227d527127d9cad4482f82c085ac52109c9ea29d",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-f44a99429e7d73d700b14942c82632d9f77670a647833556ff25d5df83665f1f"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-d5ebf00fc86a20116d1b48cb76546abafc09167845edb958242f47c30d00d74e",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-811c169c4b4a499d0d4e5b84314dbab781404199f2e725852efe2be7c4f17952",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-8762e72bcf4e9e9697ce6575227d527127d9cad4482f82c085ac52109c9ea29d",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-b4ff868268bdbb2ad7c0a20770937d74ecc3976a3879b8c73a1173a1b3837063"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-8762e72bcf4e9e9697ce6575227d527127d9cad4482f82c085ac52109c9ea29d",
+        "start": 0,
+        "end": 845
+      }
+    ]
+  }
+}
